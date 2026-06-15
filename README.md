@@ -1,7 +1,7 @@
-Quiz Application
-Name: Jammoju Srinivasa Chary
-CodTech Intern ID: CITS915
-Overview
+Quiz Application<br>
+Name: Jammoju Srinivasa Chary <br>
+CodTech Intern ID: CITS915<br>
+Overview<br>
 The Quiz Application is a console-based Java project that allows users to answer multiple-choice questions and receive instant results based on their performance. The application evaluates user responses, calculates the total score, percentage, and displays a grade at the end of the quiz.
 
 This project was developed as part of my Java Programming Internship to demonstrate the implementation of Core Java concepts such as arrays, loops, conditional statements, user input handling, and object-oriented programming principles.
